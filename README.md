@@ -1,0 +1,2 @@
+# testnewpost
+only test
